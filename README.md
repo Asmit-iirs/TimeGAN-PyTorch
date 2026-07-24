@@ -11,6 +11,24 @@ Original TF1 code: https://github.com/jsyoon0823/TimeGAN
 
 ---
 
+## Interactive Notebook
+
+A beginner-friendly Jupyter notebook is available at
+[`notebooks/timegan_default_and_custom_data.ipynb`](notebooks/timegan_default_and_custom_data.ipynb).
+
+It covers:
+- Running TimeGAN with the built-in sine dataset (no downloads required)
+- Loading the stock / energy CSV datasets
+- Evaluating generated data with discriminative score, predictive score, and PCA / t-SNE plots
+- **Using your own data** — expected format, preprocessing steps, and common pitfalls
+
+Open it from the repo root with:
+```bash
+jupyter notebook notebooks/timegan_default_and_custom_data.ipynb
+```
+
+---
+
 ## Requirements
 
 ```bash
